@@ -108,9 +108,6 @@ class SINAD_window(wx.Frame):
                 self.device_names.append(info['name'])
                 self.device_indices.append(info['index'])
 
-        # Horizontal sizer for device and averaging selection
-        #self.control_sizer = wx.BoxSizer(wx.HORIZONTAL)
-
         # Device selection combo box
         self.device_combo = wx.ComboBox(
             self.panel,
@@ -118,8 +115,6 @@ class SINAD_window(wx.Frame):
             style=wx.CB_READONLY)
         self.device_combo.SetSelection(0)
         self.device_combo.Bind(wx.EVT_COMBOBOX, self.on_device_change)
-        #self.control_sizer.Add(self.device_combo, 1, wx.EXPAND | wx.ALL, 5)
-
         self.sizer.Add(self.device_combo, 0, wx.EXPAND)
 
 
@@ -283,4 +278,5 @@ class SINAD_window(wx.Frame):
 app = wx.App()
 app_window = SINAD_window()
 app.MainLoop()
+
 
