@@ -1,5 +1,7 @@
 # VK2ZJ SINAD Meter
 
+![alt text](https://github.com/VK2ZJ/VK2ZJ_SINAD_Meter/blob/main/VK2ZJ_SINAD_Meter.png?raw=true)
+
 This is a little python app to measure SINAD (Signal-to-Noise and Distortion ratio) in real time with a PC audio input, such as a USB audio interface.
 
 The primary use case is evaluating radios, such as when measuring FM receiver sensitivity. It's time to let those old SINADDERs have some well deserved rest on their museum shelves.
@@ -46,8 +48,6 @@ Additional info on each file in this repo:
 * requirements.txt contains the list of dependencies.
 * G0HZU_**.wav are the test vectors.
 
-
-![alt text](https://github.com/VK2ZJ/VK2ZJ_SINAD_Meter/blob/main/VK2ZJ_SINAD_Meter.png?raw=true)
 
 Contributors:
  * G0HZU
